@@ -1,0 +1,10 @@
+html{-webkit-text-size-adjust:100%;background:#fffaf0}
+body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+header{top:env(safe-area-inset-top)}
+button,select,label{touch-action:manipulation}
+input,select{font-size:16px}
+dialog{max-height:88dvh}
+.installTip{display:flex;width:100%;gap:6px;background:#e5f7ff;color:#193550;border:2px solid #193550;box-shadow:0 3px #193550;border-radius:13px;margin:14px 0 4px;padding:11px 6px;justify-content:center;font-weight:700;font-size:14px}
+#phoneStatus{background:#fff2bf;padding:12px;border-radius:12px}
+.boardFoot button{min-height:44px}
+@media(display-mode:standalone){.arena{padding-bottom:calc(24px + env(safe-area-inset-bottom))}}
