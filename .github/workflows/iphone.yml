@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['ios/**', 'src/**', 'assets/**', '.github/workflows/iphone.yml']
+    paths: ['primary/**', 'ios/**', 'src/**', 'assets/**', '.github/workflows/iphone.yml']
 permissions:
   contents: read
   pages: write
@@ -23,6 +23,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg python3-pil
           /usr/bin/python3 ios/build.py
+          mkdir tmp/iphone/primary
+          cp primary/{icon.png,primary.apk,sw.js} tmp/iphone/primary/
+          cat primary/index.html.part* > tmp/iphone/primary/index.html
+          cat primary/offline.html.part* > tmp/iphone/primary/offline.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: tmp/iphone
