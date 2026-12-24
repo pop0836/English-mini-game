@@ -2,7 +2,7 @@
 
 跟着小狐狸探索 42 个单元，用双语例句学单词，听发音、拼单词、排句子。每天闯一关，积累星星，复习错题。
 
-**[下载安卓版 1.1.0](https://github.com/pop0836/English-mini-game/raw/refs/heads/main/英语奇遇岛.apk) · [下载离线网页版](https://github.com/pop0836/English-mini-game/raw/refs/heads/main/英语奇遇岛.html)**
+**[下载安卓版 1.1.0](https://raw.githubusercontent.com/pop0836/English-mini-game/main/英语奇遇岛.apk) · [下载离线网页版](https://raw.githubusercontent.com/pop0836/English-mini-game/main/英语奇遇岛.html)**
 
 安卓支持 Android 8.0 及以上版本。电脑下载 HTML 后用 Chrome 或 Edge 打开。如果浏览器直接显示源代码，请右键点击下载链接，选择“链接另存为”。
 
