@@ -1,0 +1,104 @@
+Hello!|见面问好|初次见面，学会用英语打招呼|问候与自我介绍|问名字用 What's your name? 想知道怎么拼，就用 How do you spell ...?
+What['s|'re|'m] your name?|你叫什么名字？|name 是单数，What's 就是 What is。
+How [do|does|is] you spell it?|它怎么拼？|spell 是实义动词，主语是 you，提问用 do。
+Nice [to meet|meet|meeting] you!|很高兴认识你！|记住问候语 Nice to meet you!，to 后接动词原形。
+#Keep Tidy!|收纳小能手|整理书包，说出物品的颜色和位置|方位与单复数|in 在里面，on 在表面，under 在下方。一个物品用 is，多个用 are。
+What colour [are|is|am] the rulers?|这些尺子是什么颜色的？|rulers 是复数，搭配 are。
+My key is [in|on|under] the box.|我的钥匙在盒子里面。|在盒子内部用 in。
+My bag is [under|on|in] the chair.|我的书包在椅子下面。|在椅子下方用 under。
+#Welcome!|农场探秘|走进农场，数数身边的小动物|指示代词与数量|近处用 this 或 these，远处用 that 或 those。How many 后接可数名词复数。
+What are [these|this|that]?|这些是什么？|近处的多个事物用 these。
+How many [geese|goose|gooses] can you see?|你能看到几只鹅？|goose 的复数是 geese。
+What is [that|those|these] over there?|那边那个是什么？|远处的一个事物用 that。
+#You and Me|结交新朋友|交换姓名和兴趣，认识新朋友|人称代词与 be 动词|I 配 am，you、we、they 配 are，he、she、it 配 is。
+I [am|is|are] in Grade Seven.|我上七年级。|I 和 am 是固定搭档。
+My friends [are|am|is] in London.|我的朋友们在伦敦。|friends 可以换成 they，用 are。
+This is Mia. [She|Her|I] is my classmate.|这是米娅。她是我的同班同学。|作主语用人称代词主格 she。
+#We're Family!|我的家人|用一张全家福介绍家人和爱好|一般现在时与所有格|第三人称单数的肯定句里动词要变化。问句借助 does 后，动词用原形。人名加 's 表示所属。
+My dad [plays|play|playing] chess.|我爸爸下棋。|dad 可以换成 he，play 加 s。
+Does Lucy [like|likes|liking] music?|露西喜欢音乐吗？|does 已经体现人称，like 用原形。
+This is [Tom's|Tom|Toms] hat.|这是汤姆的帽子。|在单个人名后加 's 表示“某人的”。
+#My School|校园寻宝|看懂校园地图，描述地点和方位|There be 与位置|介绍某处有某物用 There is 或 There are，看紧跟其后的名词。between A and B 表示在两者之间。
+There [is|are|am] a gym here.|这里有一座体育馆。|a gym 是单数。
+There [are|is|has] two halls.|这里有两个礼堂。|two halls 是复数。
+The gym is [between|behind|near] the hall and the office.|体育馆在礼堂和办公室之间。|between 和 and 配对使用。
+#My Favourite Subject|我爱的学科|聊聊最爱的科目，学会说明理由|并列、转折和原因|and 表示并列，but 表示转折，because 引出原因。
+I like art [and|because|or] music.|我喜欢美术和音乐。|两个并列的爱好用 and 连接。
+Maths is hard [but|because|or] fun.|数学很难，却很有趣。|难和有趣在这里形成转折。
+I like IT [because|but|or] it's useful.|我喜欢信息技术，因为它有用。|because 后面给出喜欢的原因。
+#Fun Clubs|趣味社团|展示拿手本领，选择喜欢的社团|can 表达能力|can 后接动词原形。否定式是 can't，提问时把 can 移到主语前。
+She can [sing|sings|singing] well.|她很会唱歌。|即使主语是 she，can 后也用原形。
+[Can|Does|Is] he play the drums?|他会打鼓吗？|问能力时用 Can 加主语和动词原形。
+I [can't|am not|don't can] swim yet.|我还不会游泳。|can 的否定缩写为 can't。
+#A Day in the Life|我的一天|读懂时钟，说说一天的作息|时间表达与日常问句|具体时刻前用 at。问几点用 What time，问某人通常做什么要选对 do 或 does。
+I get up [at|on|in] six.|我六点起床。|具体钟点前用 at。
+What time [does|do|is] Eva get up?|伊娃几点起床？|Eva 是第三人称单数，问句借助 does。
+It's a quarter [to|past|at] eight.|现在是七点四十五。|差一刻到八点，用 a quarter to eight。
+#Happy Birthday!|生日派对|策划生日派对，说对日期和价格|序数词与特殊疑问句|日期常用序数词。问时间用 when，问价格用 how much，问数量用 how many。
+Today is my [twelfth|twelve|twelveth] birthday.|今天是我的十二岁生日。|twelve 变序数词时把 ve 换成 f，再加 th。
+[When|Where|Who] is your birthday?|你的生日是什么时候？|问时间用 when。
+[How much|How many|How old] is the cake?|这个蛋糕多少钱？|直接询问物品的价格用 How much is ...?
+#Animal Friends|动物伙伴|走进动物园，介绍喜欢的动物|疑问词、形容词和复数|why 问原因，形容词可以修饰名词或放在 be 后面。注意不规则复数。
+[Why|Where|When] do you like foxes?|你为什么喜欢狐狸？|回答可以从 Because 开始。
+Penguins are [playful|play|playfully].|企鹅很爱玩。|be 后用形容词 playful 描述特点。
+We saw two [wolves|wolf|wolfs].|我们看到了两只狼。|wolf 变复数时把 f 换成 ves。
+#No Rules, No Order|规则守护者|读懂校园规则，礼貌提醒同学|祈使句与情态动词|提醒别人做某事用动词原形开头。禁止用 Don't 或 mustn't。have to 随主语变化。
+[Don't run|Doesn't run|Not running] in the hallway.|别在走廊里跑。|否定祈使句用 Don't 加动词原形。
+You [mustn't|don't have to|can] feed the animals.|禁止给动物喂食。|mustn't 表示禁止，don't have to 表示不必。
+She [has to|have to|having to] wear a uniform.|她必须穿校服。|主语是 she，have 变成 has。
+#Keep Fit|活力运动场|找到球拍的主人，聊聊运动频率|物主代词与频率|my 后跟名词，mine 可以独立使用。频度副词通常放在 be 后、实义动词前。
+The red racket is [mine|my|me].|红色球拍是我的。|mine 相当于 my racket。
+I [usually jog|jog usually|am usually jog] after school.|我通常放学后慢跑。|usually 放在实义动词 jog 之前。
+[How often|How long|How far] do you swim?|你多久游一次泳？|问频率用 How often，回答可以说 Twice a week.
+#Eat Well|美味餐厅|开口点餐，分清食物的数量|选择疑问句与名词|提出两种选择用 or。可数名词复数前用 many，不可数名词前用 much。
+Would you like tea [or|because|but] coffee?|你想喝茶还是咖啡？|用 or 列出可选的两种饮品。
+How [much|many|few] sugar do you need?|你需要多少糖？|这里 sugar 是不可数名词。
+How many [dumplings|dumpling|rice] do you want?|你想要几个饺子？|many 后跟可数名词复数。
+#Here and Now|此时此刻|拨通电话，描述正在发生的事|现在进行时|正在发生的动作用 am、is 或 are 加动词的 -ing 形式，be 要与主语一致。
+I [am reading|is reading|reading] right now.|我现在正在阅读。|主语是 I，要用 am reading。
+Look! They [are running|is running|are runing].|看！他们正在跑步。|they 用 are，run 先双写 n 再加 ing。
+What's Dad [doing|do|does] now?|爸爸现在正在做什么？|What's 是 What is 的缩写，is 后搭配 doing。
+#Rain or Shine|晴雨播报|化身天气主播，报道山间见闻|进行时的否定与提问|在 be 后加 not 表示没有在做。提问时将 be 提到主语前。注意动词词尾变化。
+[Is|Does|Are] it raining now?|现在在下雨吗？|raining 前需要 be，it 搭配 is。
+We [aren't|don't|isn't] climbing now.|我们现在没在爬山。|we are 的否定形式是 we aren't。
+The sun is [shining|shineing|shines].|阳光正照耀着。|shine 去掉不发音的 e 再加 ing。
+#A Day to Remember|难忘的一天|打开旅行日记，回忆昨天的见闻|一般过去时|说过去发生的事，be 变 was 或 were。规则动词一般加 ed，注意不规则动词。
+The trip [was|were|is] great yesterday.|昨天的旅行很棒。|trip 是单数，yesterday 表示过去。
+We [visited|visit|visiting] a farm last week.|上周我们参观了一座农场。|visit 直接加 ed。
+I [went|go|goed] home early yesterday.|昨天我很早就回了家。|go 的过去式是不规则变化 went。
+#Once upon a Time|童话森林|讲一个有起因和结局的英语故事|过去时的疑问与否定|实义动词借助 did 提问，用 didn't 否定，后面的动词恢复原形。
+Did the king [see|saw|seen] the bird?|国王看见那只鸟了吗？|did 后用原形 see。
+He didn't [tell|told|tells] a lie.|他没有说谎。|didn't 后面用 tell。
+The duckling [became|become|becomed] a swan.|小鸭子变成了天鹅。|become 的过去式是 became。
+#Happy Holiday|假日奇遇|重温假日旅行，分享有趣的发现|不定代词与过去时|something 常用于肯定句，anything 常用于疑问句和否定句。形容词放在这些不定代词之后。
+Did you see [anything special|special anything|special nothing]?|你看见什么特别的东西了吗？|疑问句里用 anything，修饰语 special 放后面。
+There was [nothing|anything|everything] in my bag.|我的包里什么都没有。|nothing 本身就有否定含义。
+We [took|take|taked] photos last Sunday.|上周日我们拍了照片。|take 的过去式是 took。
+#Home Sweet Home|温暖的家|分工做家务，学会礼貌地请求|用 can 和 could 请求|Could you ...? 请别人帮忙，Could I ...? 征求许可。情态动词后接原形。
+Could [you|I|we] help me, Tom?|汤姆，你能帮帮我吗？|请对方帮忙用 Could you ...?
+Could I [borrow|borrowing|borrowed] your bike?|我能借你的自行车吗？|could 后接原形，借入用 borrow。
+[Mum, can I|Mum, do I|Mum, am I] invite a friend over?|妈妈，我能邀请朋友来家里吗？|向家人征求许可可以用 Can I ...?
+#Same or Different?|异同大挑战|比较朋友的特点，发现彼此的共同点|比较级与同级比较|两者比较常用比较级加 than。多音节词前多用 more，as 和 as 中间用原级。
+Sam is [taller|tall|tallest] than Ben.|萨姆比本高。|看到 than，tall 加 er。
+She's [more outgoing|outgoinger|most outgoing] than me.|她比我更外向。|outgoing 的比较级用 more outgoing。
+I'm as [busy|busier|busiest] as you.|我和你一样忙。|as 和 as 之间放形容词原级。
+#Amazing Plants and Animals|自然之最|探索动植物世界的特别纪录|形容词最高级|在一组里表示“最……”常用 the 加最高级。注意 best、biggest 和 most 的用法。
+It's the [tallest|taller|tall] tree here.|这是这里最高的树。|范围是这里所有的树，tall 加 est。
+This is the [biggest|bigest|bigger] leaf of all.|这是所有叶子中最大的。|big 先双写 g 再加 est。
+It's the [most beautiful|more beautiful|beautifulest] flower here.|这是这里最美的花。|beautiful 前加 most 构成最高级。
+#What a Delicious Meal!|小小料理师|读懂食谱，夸一夸朋友的手艺|感叹句与食物计量|What 引出名词短语，How 直接修饰形容词或副词。不可数名词可以用量词来计数。
+[What a|How|What] delicious meal!|多美味的一餐啊！|meal 是单数可数名词，要用 What a 加形容词和名词。
+[How|What|What a] sweet the pie is!|这个派真甜啊！|sweet 直接跟在 How 后面，再接主语和谓语。
+We need two [cups of milk|cup of milk|cups of milks].|我们需要两杯牛奶。|用 cup 计数，two 后用 cups，milk 不加 s。
+#Plan for Yourself|梦想计划|写下职业梦想，规划下一步行动|be going to 与不定式|表示计划用 be going to 加动词原形。want、plan、hope 后常用 to do。
+I [am going to|is going to|going to] study art.|我打算学美术。|主语 I 搭配 am，不能漏掉 be。
+She plans [to write|writing|writes] a novel.|她计划写一本小说。|plan to do 表示计划做某事。
+We are going to [build|building|built] a bridge.|我们打算建一座桥。|be going to 后用动词原形。
+#When Tomorrow Comes|未来之城|展开想象，预测未来的生活|will 表达将来|will 后用动词原形。否定用 won't，提问时把 Will 放在主语前。
+Robots will [help|helps|helping] us.|机器人将会帮助我们。|will 后接原形 help。
+I [won't|don't will|won't to] forget you.|我不会忘记你。|will not 缩写为 won't。
+[Will|Do|Are] we live on Mars one day?|有朝一日我们会住在火星上吗？|对未来提问用 Will 加主语和动词原形。
+#Let's Communicate!|沟通之桥|练习沟通，推想不同选择的结果|零条件句与第一条件句|表达规律时两边都用一般现在时。说未来可能发生的事，if 从句用一般现在时，主句常用 will。
+If you heat ice, it [melts|melt|melting].|冰受热就会融化。|这是一般规律，it 后用 melts。
+If it [rains|will rain|rain] tomorrow, I'll call you.|如果明天下雨，我就给你打电话。|if 从句用一般现在时，it 后用 rains。
+If you listen, you [will learn|will learning|will learns] more.|如果你倾听，就会学到更多。|主句表示将来的结果，用 will 加动词原形。

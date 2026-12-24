@@ -1,0 +1,7 @@
+/tmp/
+/android/signing/
+*.jks
+*.p12
+*.keystore
+*.dpapi
+*.idsig

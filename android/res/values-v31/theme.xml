@@ -1,0 +1,8 @@
+<resources>
+    <style name="IslandTheme" parent="IslandBase">
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowSplashScreenBackground">@color/sky</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/fox</item>
+    </style>
+</resources>

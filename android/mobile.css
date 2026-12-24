@@ -1,0 +1,27 @@
+html{-webkit-text-size-adjust:100%;overscroll-behavior-y:none;color-scheme:light}
+button,select,label{touch-action:manipulation;-webkit-user-select:none}
+.nativeTitle{padding:11px 12px;background:#d7f3ff;border-radius:11px;display:flex;align-items:center;gap:8px;font-weight:800}
+.nativeTitle small{margin-left:auto;font-size:12px}
+dialog{max-height:90vh;max-height:90dvh}
+#app>.launch{margin:30vh auto 0;text-align:center;padding:24px;font-size:16px;line-height:1.8}
+@media(max-width:800px){
+ body:has(.arena){padding-bottom:18px}
+ .stats .icon{position:relative}
+ .stats .icon:after,.pin:after,.slower:after,.listen:after{content:"";position:absolute;inset:-4px}
+ .slower,.listen{position:relative}
+ .boardFoot>button{min-height:48px}
+ .boardFoot .plain{padding-left:10px;padding-right:10px}
+ .heroBody h1{max-width:100%;overflow-wrap:break-word}
+ #toast{bottom:84px}
+ .bookPick{padding:8px 10px}
+ .action button,.piece{min-height:42px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .top{min-height:52px}
+ .arena{padding-top:10px}
+ .boardBody{padding:12px 20px}
+ .boardTop{padding:4px 16px}
+ .boardFoot{padding:9px 16px 13px}
+ .progress{margin:11px 0}
+ .options{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
